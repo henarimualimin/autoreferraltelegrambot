@@ -6,6 +6,8 @@
 [![Platform](https://img.shields.io/badge/Platform-Termux%20%7C%20Linux%20%7C%20Windows-green)](https://github.com/henarimualimin/autoreferraltelegrambot)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-autoreferraltelegrambot-black?logo=github)](https://github.com/henarimualimin/autoreferraltelegrambot)
 
+![Result](./result.jpg)
+
 Script otomasi Telegram berbasis Python yang dirancang untuk mengeksekusi *task airdrop* secara dinamis. Menggunakan **"Hajar Engine"** yang secara cerdas mendeteksi pesan bot, menyelesaikan berbagai jenis captcha, melakukan *auto-join* grup, dan mengirimkan data (Wallet, Sosmed, Email) secara otomatis.
 
 > **⚠️ PENTING (SECURITY WARNING):** 
