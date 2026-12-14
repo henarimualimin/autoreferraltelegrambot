@@ -31,7 +31,32 @@ Script otomasi Telegram berbasis Python yang dirancang untuk mengeksekusi *task 
 
 ---
 
-## 🛠️ Prasyarat
+## 🔑 Cara Mendapatkan & Mengisi `apikey.txt` (Captcha API)
+
+Jika bot airdrop yang kamu kerjakan menggunakan **Captcha Gambar** (bukan matematika atau emoji), script membutuhkan **API Key** dari penyedia layanan captcha. Ini berbayar, tapi sangat murah (sekitar **$0.5 - $1 per 1000 captcha**).
+
+### 📝 Langkah-langkah:
+
+1. **Daftar Akun** di salah satu provider berikut:
+   - [Anti-Captcha](https://anti-captcha.com/) *(Rekomendasi)*
+   - [2Captcha](https://2captcha.com/)
+   - [AzCaptcha](http://azcaptcha.com/)
+
+2. **Isi Saldo** di dashboard provider tersebut (minimal **$1**).
+
+3. **Copy API Key** dari halaman *Dashboard* / *Settings* akun kamu.
+
+4. **Buat file `apikey.txt`** di folder yang sama dengan `fullbot.py`.
+
+5. **Isi file tersebut** dengan format `APIKEY|nama_provider`.
+
+### 📌 Contoh isi file `apikey.txt`:
+
+```bash
+abcdef1234567890abcdef1234567890|anticaptcha
+```
+
+## 🛠️ Prasyaratan
 
 Sebelum menjalankan script, pastikan kamu sudah menyiapkan:
 1. **Python 3.8+** terinstall di perangkat (Termux/Linux/Windows).
@@ -168,7 +193,7 @@ python -m pip install telethon colorama requests faker emoji beautifulsoup4 func
 
 ## Kredit
 
-- Script: `@Yeniitaf`
+- Script: `@Yeniitaf | henari mualimin`
 - Komunitas: `https://t.me/airdropdiggerid`
 
 ---
